@@ -12,4 +12,5 @@
 5. [Dijagrami, vizuelni prikaz funkcionalnosti]
 (https://github.com/SoftverInzenjeringETFSA/Si2015Tim4/blob/master/Dijagrami.pdf)
 
-
+6. [Uputstvo za postavljanje okruzenja]
+(https://github.com/SoftverInzenjeringETFSA/Si2015Tim4/blob/master/UputstvoZaPostavljanjeOkruzenja/InstalacijaPDF.pdf)
