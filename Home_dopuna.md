@@ -6,12 +6,10 @@
 
 3. [SRS](https://github.com/SoftverInzenjeringETFSA/Si2015Tim4/blob/master/SRS.pdf)
 
-4.
-[Uputstvo za korisnike]
+4. [Uputstvo za korisnike]
 (https://github.com/SoftverInzenjeringETFSA/Si2015Tim4/blob/master/UputstvoKorisnickiInterfejsi.pdf)
 
-5.
-[Dijagrami, vizuelni prikaz funkcionalnosti]
+5. [Dijagrami, vizuelni prikaz funkcionalnosti]
 (https://github.com/SoftverInzenjeringETFSA/Si2015Tim4/blob/master/Dijagrami.pdf)
 
 
